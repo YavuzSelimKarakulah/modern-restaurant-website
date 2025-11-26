@@ -1,0 +1,81 @@
+.room-list {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.room-card {
+    display: flex;
+    background-color: #fff;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.room-image {
+    width: 40%;
+    height: auto;
+    object-fit: cover;
+    min-height: 250px;
+}
+
+.room-details {
+    width: 60%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.room-details h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.6em;
+}
+
+.description {
+    margin-bottom: 20px;
+}
+
+.amenities {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.pricing {
+    font-size: 1.1em;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #d9534f;
+}
+
+.book-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.book-button:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width: 900px) {
+    .room-card {
+        flex-direction: column;
+    }
+
+    .room-image,
+    .room-details {
+        width: 100%;
+    }
+}

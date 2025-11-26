@@ -1,0 +1,97 @@
+/* Genel Typography Ayarları (Varsayalım ki body ve header/nav zaten tanımlı) */
+h1 {
+    font-size: 2.5em; /* Büyük başlık */
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #555;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.4em;
+    color: #007bff;
+    margin-top: 15px;
+}
+
+p {
+    font-size: 1em;
+    line-height: 1.7;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.lead-text {
+    font-size: 1.15em;
+    font-weight: 500;
+    color: #444; /* Daha belirgin metin */
+}
+
+/* Flexbox ile İki Kolonlu Yapı */
+.story-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; /* İçeriklerin üstten hizalanması */
+}
+
+.image-column {
+    flex: 1; /* Görsel kolonu */
+    min-width: 300px; /* Görselin minimum genişliği */
+}
+
+.text-column {
+    flex: 2; /* Metin kolonu daha fazla yer kaplar */
+}
+
+/* Görsel Düzenleme */
+.responsive-image {
+    width: 100%; /* Kendi kolonu içinde tam genişlik */
+    height: auto; /* Oranını koru */
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Ek Bilgiler Bölümü */
+.additional-info {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.info-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.info-card {
+    flex: 1;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Düzen */
+@media (max-width: 900px) {
+    /* İki ana kolonu alt alta getir */
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    /* Kartları alt alta getir */
+    .info-cards {
+        flex-direction: column;
+    }
+}

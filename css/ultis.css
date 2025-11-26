@@ -1,0 +1,91 @@
+:root {
+    --white: #ffffff;
+    --primary: #007bf0;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --danger: #dc3545;
+    --warning: #e88d37;
+    --info: #17a2b8;
+    --dark: #2a2a2a;
+    --light: #f8f9fa;
+}
+
+.text-primary {color: var(--primary);}
+.text-secondary {color: var(--secondary);}
+.text-success {color: var(--success);}
+.text-danger {color: var(--danger);}
+.text-warning {color: var(--warning);}
+.text-info {color: var(--info);}
+.text-dark {color: var(--dark);}
+.text-light {color: var(--light);}
+
+
+.bg-primary {background-color: var(--primary);}
+.bg-secondary {background-color: var(--secondary);}
+.bg-success {background-color: var(--success);}
+.bg-danger {background-color: var(--danger);}
+.bg-warning {background-color: var(--warning);}
+.bg-info {background-color: var(--info);}
+.bg-dark {background-color: var(--dark);}
+.bg-light {background-color: var(--light);}
+
+
+.btn{
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+}   
+.btn:hover{
+    opacity: 0.9;
+}
+
+.btn-primary{
+    color: var(--white);
+    background-color: var(--primary);
+}
+.btn-secondary{
+    color: var(--white); 
+    background-color: var(--secondary);
+}
+.btn-success{
+    color: var(--white); 
+    background-color: var(--success);
+}
+.btn-danger{
+    color: var(--white); 
+    background-color: var(--danger);
+}
+.btn-warning{
+    color: var(--dark); 
+    background-color: var(--warning);
+}
+.btn-info{
+    color: var(--white); 
+    background-color: var(--info);
+}
+.btn-dark{
+    color: var(--white); 
+    background-color: var(--dark);
+}
+.btn-light{
+    color: var(--dark); 
+    background-color: var(--light);
+}
+.btn-outline-primary{
+    background-color: #e88d37;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+.btn-outline-primary:hover{
+    background-color: var(--white);
+    color: #e88d37;
+    border: 2px solid #e88d37;
+    opacity: calc(.7);
+}
+.btn-outline-primary:active{
+    background-color: #ae5400;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
